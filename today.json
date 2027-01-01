@@ -1,8 +1,8 @@
 {
-  "date": "2027-01-01",
-  "title": "2027-01-01 오늘의 아침뉴스",
-  "summary": "새해 첫날 강추위(서울 -13~-6°C · 체감 -21°C) · 뉴욕 3대 지수 나흘째 하락(나스닥 -1.11%) · 미국채 10년물 5.21%(+15bp) · 원/달러 1,325.9원",
-  "audioUrl": "https://jisun0914-dotcom.github.io/morning-news/news-2027-01-01.mp3",
-  "durationSec": 114,
+  "date": "2027-01-02",
+  "title": "2027-01-02 오늘의 아침뉴스",
+  "summary": "주말 강추위(서울 -9~-4°C · 전국 미세먼지 좋음) · 한국 12월 수출 1,413억 달러 역대 최대 · 12/31 뉴욕증시(나스닥 -0.96%) · 미국채 10년물 5.21%",
+  "audioUrl": "https://jisun0914-dotcom.github.io/morning-news/news-2027-01-02.mp3",
+  "durationSec": 121,
   "topics": ["날씨", "미국증시", "금리", "경제"]
 }
